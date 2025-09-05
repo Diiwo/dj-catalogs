@@ -1,0 +1,44 @@
+from django.contrib import admin
+from dj_catalogs.infrastructure.catalogs import (
+    GeneralState,
+    SeverityLevel,
+    ReasonForConsultation,
+    AppointmentType,
+    DiagnosisType,
+    AntecedentCategory,
+    Antecedent,
+    Habit,
+    Allergy,
+    Medication,
+    DosageUnit,
+    DosageFrequency,
+    ProcedureCategory,
+    Procedure,
+    ProcedureConsent,
+    MedicalProduct,
+    Symptom,
+    BodySystem,
+    SystemSymptom,
+    Specialty
+)
+
+admin.site.register(GeneralState)
+admin.site.register(SeverityLevel)
+admin.site.register(ReasonForConsultation)
+admin.site.register(AppointmentType)
+admin.site.register(DiagnosisType)
+admin.site.register(AntecedentCategory)
+admin.site.register(Antecedent)
+admin.site.register(Habit)
+admin.site.register(Allergy)
+admin.site.register(Medication)
+admin.site.register(DosageUnit)
+admin.site.register(DosageFrequency)
+admin.site.register(ProcedureCategory)
+admin.site.register(Procedure)
+admin.site.register(ProcedureConsent)
+admin.site.register(MedicalProduct)
+admin.site.register(Symptom)
+admin.site.register(BodySystem)
+admin.site.register(SystemSymptom)
+admin.site.register(Specialty)

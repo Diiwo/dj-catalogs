@@ -1,0 +1,10 @@
+from .clinical_states import * # noqa
+from .consultation import * # noqa
+from .diagnosis import * # noqa
+from .lifestyle import * # noqa
+from .medication import * # noqa
+from .procedures import * # noqa
+from .supplies import * # noqa
+from .symptoms import * # noqa
+from .users import * # noqa
+from .procedures import * # noqa
